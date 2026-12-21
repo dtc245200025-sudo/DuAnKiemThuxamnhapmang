@@ -1,0 +1,11 @@
+B207 - Log kiem thu gioi han bo dem Heap
+Tep log: /home/minh-duc/Dự án Kiểm thử/B207-heap-cDOQDu.log
+Thoi diem: 2026-12-05 22:25:34 +07
+
+$ ./heap_check_asan ABCDEFG
+OK: ABCDEFG
+Ma thoat: 0
+
+$ ./heap_check_asan ABCDEFGH
+REJECT
+Ma thoat: 1
